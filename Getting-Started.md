@@ -2,7 +2,7 @@
 Because the FRC Driver Station runs only on Windows, most of us have chosen to do our programming in Windows as well.  You are free to use Mac OSX, but these instructions will cover only Windows installations.
 
 # Software to download
-* [Java](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Java](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) - Accept the license terms and select the latest stable Windows x64 build (jdk-?????-windows-x64.exe). 
 * [IntelliJ](https://www.jetbrains.com/idea/download/)
 * [Gradle](https://gradle.org/gradle-download/)
 * [SourceTree](https://www.sourcetreeapp.com/)
