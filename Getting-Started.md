@@ -16,7 +16,7 @@ You may also be required to create Atlassian, Oracle, and JetBrains accounts in 
 
 # Setting up your tools
 1. Be sure you have all the software mentioned above downloaded and accounts created
-2. Install Java (if you don't already have it installed)
+2. [Install Java](https://github.com/frc5687/chassisbot/wiki/Install-Java) (if you don't already have it installed)
 3. Install IntelliJ
 4. Install Gradle
 5. Install SourceTree
