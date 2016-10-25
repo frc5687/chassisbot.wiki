@@ -17,6 +17,6 @@
 4. Install Gradle
 5. Install SourceTree
 6. Checkout the chassisbot project
-7. Prep gradle
+7. Open the project in IntelliJ
 8. Build the project
 9. Do a test deploy
