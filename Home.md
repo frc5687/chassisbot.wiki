@@ -1,4 +1,4 @@
-# Welcome to the Outliers' 2016 Off-season home!
+# Welcome to the Outliers' 2016 off-season home!
 
 * To start with, you'll need to get your programming environment set up.  
 Please follow the instructions on our [Getting Started](https://github.com/frc5687/chassisbot/wiki/Getting-Started) page.
