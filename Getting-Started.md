@@ -3,6 +3,7 @@
 * [IntelliJ](https://www.jetbrains.com/idea/download/)
 * [Gradle](https://gradle.org/gradle-download/)
 * [SourceTree](https://www.sourcetreeapp.com/)
+* [git](https://git-scm.com/)
 * [Slack](https://slack.com/downloads) - optional
 
 # Accounts you will need
