@@ -1,3 +1,6 @@
+# Note
+Because the FRC Driver Station runs only on Windows, most of us have chosen to do our programming in Windows as well.  You are free to use Mac OSX, but these instructions will cover only Windows installations.
+
 # Software to download
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [IntelliJ](https://www.jetbrains.com/idea/download/)
