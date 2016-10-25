@@ -5,7 +5,7 @@ Because the FRC Driver Station runs only on Windows, most of us have chosen to d
 * [Java](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) - Accept the license terms and select the latest stable Windows x64 build (jdk-?????-windows-x64.exe). 
 * [IntelliJ](https://www.jetbrains.com/idea/download/) - Download the Windows Community edition
 * [Gradle](https://gradle.org/gradle-download/) - Choose the "Binary only distribution"
-* [SourceTree](https://www.sourcetreeapp.com/) - 
+* [SourceTree](https://www.sourcetreeapp.com/) - Just click the green Download for Windows button
 * [git](https://git-scm.com/)
 * [Slack](https://slack.com/downloads) - optional
 
@@ -19,7 +19,7 @@ You may also be required to create Atlassian, Oracle, and JetBrains accounts in 
 2. [Install Java](https://github.com/frc5687/chassisbot/wiki/Install-Java) (if you don't already have it installed)
 3. [Install IntelliJ](https://github.com/frc5687/chassisbot/wiki/Install-IntelliJ)
 4. [Install Gradle](https://github.com/frc5687/chassisbot/wiki/Install-Gradle)
-5. Install SourceTree
+5. [Install SourceTree](https://github.com/frc5687/chassisbot/wiki/Install-SourceTree)
 6. Checkout the chassisbot project
 7. Open the project in IntelliJ
 8. Build the project
