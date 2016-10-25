@@ -9,6 +9,7 @@
 # Accounts you will need
 * Slack - if you aren't on slack, please reach out to Ryan or Ben
 * [GitHub](https://github.com/join?source=header) - Once you have created your account, let Ben or Ryan know so we can add you to the team
+You may also be required to create Atlassian, Oracle, and JetBrains accounts in order to download their tools.
 
 # Setting up your tools
 1. Be sure you have all the software mentioned above downloaded and accounts created
